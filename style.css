@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    width: 99.79vw;
+    height: 99vh;
+}
+
+header{
+    width: 15%;
+    height: 100vh;
+    background-color: #83abb3;
+}
+ 
+header ul {
+    list-style: none;
+    font-family: Roboto;
+    font-weight: bold;
+}
+
+header ul li{
+    color: #607483;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 2%;
+    margin-bottom: 8%;
+    border-bottom: #6a848a solid 2px;
+}
+header ul a{
+    text-decoration: none;
+}
+
+header ul li img{
+    border: none;
+}
+
+header ul li:hover{
+    border-bottom: #467580 solid 2px;
+    color: #467580;
+}
+
+.contact{
+    margin-top: 500px;
+    border-bottom: none;
+    border-top: #6a848a solid 2px;
+}
+
+.contact:hover{
+    border-bottom: none;
+    border-top: #467580 solid 2px;
+    color: #467580;
+}
+
+nav{
+    width: 100%;
+    height: 10%;
+    border-left: #6a848a dashed 4px;
+    background-color: #93B7BE;
+}
+
+main{
+    width: 85%;
+    height: 100vh;
+}
+
+
+.content{
+    width: 100%;
+    height: 90%;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blocks{
+    width: 90%;
+    height: 90%;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 25% 25% 25% 25%;
+    gap: 8px;
+    
+}
+
+.block-one{
+    grid-column-start: 1;
+    grid-row-start: 1;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.block-two{
+    grid-column-start: 1;
+    grid-row-start: 2;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.block-three{
+    grid-column-start: 2;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.block-four{
+    grid-column-start: 3;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.block-five{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 5; 
+    background-color: white;
+    border-radius: 15px;
+}
+
+.block-six{
+    grid-column-start: 3;
+    grid-column-end: 5;
+    grid-row-start: 3;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.block-seven{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 4;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.block-eight{
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 4;
+    background-color: white;
+    border-radius: 15px;
+}
