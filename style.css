@@ -6,6 +6,11 @@
 }
 
 body{
+    --c1: #6b6bd6;
+    --c2: #e74f4f;
+    --c3: #fc921f;
+    --c4: #149ece;
+
     display: flex;
     width: 99.79vw;
     height: 99vh;
@@ -96,6 +101,44 @@ main{
     border-radius: 15px;
 }
 
+.charts{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    place-content: center;
+    flex-flow: wrap;
+    gap: 2rem;
+}
+
+.pie{
+    width: 50%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-image: conic-gradient(from 30deg,
+        var(--c1) 40%,
+        var(--c2) 0 65%,
+        var(--c3) 0 85%,
+        var(--c4) 0
+    );
+}
+
+.donut{
+    background-image: 
+        radial-gradient(
+            white 0 40%,
+            transparent 40% 70%,
+            white 70%
+        ),
+
+        conic-gradient(from 30deg,
+            var(--c1) 40%,
+            var(--c2) 0 65%,
+            var(--c3) 0 85%,
+            var(--c4) 0
+        );
+}
+
 .block-two{
     grid-column-start: 1;
     grid-row-start: 2;
@@ -109,6 +152,67 @@ main{
     grid-row-end: 3;
     background-color: white;
     border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calendar{
+    background-color: #111111;
+    border-radius: 10px;
+    box-shadow: 0 0 30px #222222;
+    overflow: hidden;
+    width: 260px;
+    height: 330px;
+    color: white;
+    padding: 20px;
+}
+
+.calendar-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.btn{
+    cursor: pointer;
+}
+
+#month-year{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.weekdays, .days{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.weekdays div, .days div{
+    width: 14.28%;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.days div{
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.days div:hover{
+    background-color: white;
+    color: orangered;
+}
+
+.days .today{
+    background-color: orangered ;
+    color: white;
+}
+
+.days .fade{
+    color: #555;
 }
 
 .block-four{
@@ -118,6 +222,36 @@ main{
     grid-row-end: 3;
     background-color: white;
     border-radius: 15px;
+}
+
+.chart-container{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    width: 80%;
+    height: 300px;
+    margin: 50px auto;
+    border-left: 1px solid green;
+    border-bottom: 1px solid green;
+    padding: 10px;
+}
+
+.bar{
+    width: 50%;
+    background-color: #3498db;
+    text-align: center;
+    color: white;
+    margin: 0 5px;
+}
+
+.bar span{
+    display: block;
+    padding: 5px 0;
+}
+
+.label{
+    text-align: center;
+    margin-top: 0px;
 }
 
 .block-five{
