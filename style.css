@@ -4,6 +4,13 @@
     margin: 0;
     padding: 0;
 }
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* blokada przewijania */
+}
 
 body{
     --c1: #6b6bd6;
@@ -12,8 +19,9 @@ body{
     --c4: #149ece;
 
     display: flex;
-    width: 99.79vw;
-    height: 99vh;
+    width: 100vw;
+    height: 100vh;
+    font-family: Roboto;
 }
 
 header{
@@ -28,7 +36,7 @@ header ul {
     font-weight: bold;
 }
 
-header ul li{
+header ul li h1{
     color: #607483;
     margin-left: 20%;
     margin-right: 20%;
@@ -43,12 +51,17 @@ header ul a{
 header ul li img{
     border: none;
 }
-
+body.dark-mode header h1{
+    color: black;
+    border-bottom: black solid 2px;
+}
 header ul li:hover{
     border-bottom: #467580 solid 2px;
     color: #467580;
 }
-
+header ul li:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
 .contact{
     margin-top: 500px;
     border-bottom: none;
@@ -61,7 +74,81 @@ header ul li:hover{
     color: #467580;
 }
 
+.nav-left a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 40px;
+}
+body.dark-mode nav{
+    border-left: black dashed 4px;
+}
+.user-profile {
+    position: relative;
+}
+
+.user-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.user-profile img:hover {
+    transform: scale(1.05);
+}
+
+.user-card {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 100vh;
+    background: linear-gradient(180deg, #1e2a38, #2d3f54);
+    color: #f0f0f0;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.4);
+    padding: 30px 20px;
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 200;
+    transition: transform 0.3s ease-in-out;
+}
+
+.user-card h2 {
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.user-card p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+
+body.dark-mode .user-card {
+    background: linear-gradient(180deg, #15202b, #1e2a38);
+}
+body.dark-mode .user-card {
+    background: #2a2a2a;
+    color: #f0f0f0;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+}
+
+
 nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
     width: 100%;
     height: 10%;
     border-left: #6a848a dashed 4px;
@@ -77,12 +164,14 @@ main{
 .content{
     width: 100%;
     height: 90%;
-    background-color: aqua;
+    background: #f2f6fa;
     display: flex;
     justify-content: center;
     align-items: center;
 }
-
+body.dark-mode .content{
+    background-color: #111111;
+}
 .blocks{
     width: 90%;
     height: 90%;
@@ -93,7 +182,9 @@ main{
     gap: 8px;
     
 }
-
+.blockss{
+    background-color: #93B7BE;
+}
 .block-one{
     grid-column-start: 1;
     grid-row-start: 1;
@@ -126,9 +217,24 @@ main{
 .donut{
     background-image: 
         radial-gradient(
-            white 0 40%,
+            rgb(255, 255, 255) 0 40%,
             transparent 40% 70%,
-            white 70%
+            rgb(255, 255, 255) 70%
+        ),
+
+        conic-gradient(from 30deg,
+            var(--c1) 40%,
+            var(--c2) 0 65%,
+            var(--c3) 0 85%,
+            var(--c4) 0
+        );
+}
+body.dark-mode .donut{
+    background-image: 
+        radial-gradient(
+            #2b2b2b 0 40%,
+            transparent 40% 70%,
+            #2b2b2b 70%
         ),
 
         conic-gradient(from 30deg,
@@ -231,8 +337,8 @@ main{
     width: 80%;
     height: 300px;
     margin: 50px auto;
-    border-left: 1px solid green;
-    border-bottom: 1px solid green;
+    border-left: 2px dashed rgb(0, 0, 0);
+    border-bottom: 2px dashed rgb(0, 0, 0);
     padding: 10px;
 }
 
@@ -242,8 +348,9 @@ main{
     text-align: center;
     color: white;
     margin: 0 5px;
+    background: linear-gradient(180deg, #3498db, #1d6fa5);
+    border-radius: 6px 6px 0 0;
 }
-
 .bar span{
     display: block;
     padding: 5px 0;
@@ -285,4 +392,33 @@ main{
     grid-row-start: 4;
     background-color: white;
     border-radius: 15px;
+}
+.blocks > div {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0.1,0.18);
+    transition: all 0.2s ease;
+    padding: 10px;
+}
+.blocks > div:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.12);
+}
+
+body.dark-mode {
+    background: #1a1a1a;
+    color: #f0f0f0;
+}
+
+body.dark-mode header {
+    background: linear-gradient(180deg, #222, #444);
+}
+
+body.dark-mode nav {
+    background: #2a2a2a;
+}
+
+body.dark-mode .blocks > div {
+    background: #2b2b2b;
+    color: #eee;
 }
