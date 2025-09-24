@@ -1,18 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-*{
+* {
     margin: 0;
     padding: 0;
 }
-html, body {
+
+html,
+body {
     margin: 0;
     padding: 0;
     width: 100%;
     height: 100%;
-    overflow: hidden; /* blokada przewijania */
+    overflow: hidden;
+    /* blokada przewijania */
 }
 
-body{
+body {
     --c1: #6b6bd6;
     --c2: #e74f4f;
     --c3: #fc921f;
@@ -24,19 +27,19 @@ body{
     font-family: Roboto;
 }
 
-header{
+header {
     width: 15%;
     height: 100vh;
     background-color: #83abb3;
 }
- 
+
 header ul {
     list-style: none;
     font-family: Roboto;
     font-weight: bold;
 }
 
-header ul li h1{
+header ul li h1 {
     color: #607483;
     margin-left: 20%;
     margin-right: 20%;
@@ -44,31 +47,36 @@ header ul li h1{
     margin-bottom: 8%;
     border-bottom: #6a848a solid 2px;
 }
-header ul a{
+
+header ul a {
     text-decoration: none;
 }
 
-header ul li img{
+header ul li img {
     border: none;
 }
-body.dark-mode header h1{
+
+body.dark-mode header h1 {
     color: black;
     border-bottom: black solid 2px;
 }
-header ul li:hover{
+
+header ul li:hover {
     border-bottom: #467580 solid 2px;
     color: #467580;
 }
+
 header ul li:hover {
     background: rgba(255, 255, 255, 0.2);
 }
-.contact{
+
+.contact {
     margin-top: 500px;
     border-bottom: none;
     border-top: #6a848a solid 2px;
 }
 
-.contact:hover{
+.contact:hover {
     border-bottom: none;
     border-top: #467580 solid 2px;
     color: #467580;
@@ -86,9 +94,11 @@ header ul li:hover {
     gap: 10px;
     margin-right: 40px;
 }
-body.dark-mode nav{
+
+body.dark-mode nav {
     border-left: black dashed 4px;
 }
+
 .user-profile {
     position: relative;
 }
@@ -100,6 +110,7 @@ body.dark-mode nav{
     cursor: pointer;
     transition: transform 0.2s;
 }
+
 .user-profile img:hover {
     transform: scale(1.05);
 }
@@ -112,7 +123,7 @@ body.dark-mode nav{
     height: 100vh;
     background: linear-gradient(180deg, #1e2a38, #2d3f54);
     color: #f0f0f0;
-    box-shadow: -4px 0 15px rgba(0,0,0,0.4);
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.4);
     padding: 30px 20px;
     display: none;
     flex-direction: column;
@@ -123,7 +134,7 @@ body.dark-mode nav{
 
 .user-card h2 {
     margin-bottom: 15px;
-    border-bottom: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
     padding-bottom: 10px;
     font-size: 20px;
 }
@@ -137,14 +148,15 @@ body.dark-mode nav{
 body.dark-mode .user-card {
     background: linear-gradient(180deg, #15202b, #1e2a38);
 }
+
 body.dark-mode .user-card {
     background: #2a2a2a;
     color: #f0f0f0;
-    box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
 }
 
 
-nav{
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -155,13 +167,13 @@ nav{
     background-color: #93B7BE;
 }
 
-main{
+main {
     width: 85%;
     height: 100vh;
 }
 
 
-.content{
+.content {
     width: 100%;
     height: 90%;
     background: #f2f6fa;
@@ -169,10 +181,12 @@ main{
     justify-content: center;
     align-items: center;
 }
-body.dark-mode .content{
+
+body.dark-mode .content {
     background-color: #111111;
 }
-.blocks{
+
+.blocks {
     width: 90%;
     height: 90%;
     display: grid;
@@ -180,19 +194,21 @@ body.dark-mode .content{
     grid-template-columns: 25% 25% 25% 25%;
     grid-template-rows: 25% 25% 25% 25%;
     gap: 8px;
-    
+
 }
-.blockss{
+
+.blockss {
     background-color: #93B7BE;
 }
-.block-one{
+
+.block-one {
     grid-column-start: 1;
     grid-row-start: 1;
     background-color: white;
     border-radius: 15px;
 }
 
-.charts{
+.charts {
     height: 100%;
     display: flex;
     justify-content: center;
@@ -202,57 +218,56 @@ body.dark-mode .content{
     gap: 2rem;
 }
 
-.pie{
+.pie {
     width: 50%;
     aspect-ratio: 1;
     border-radius: 50%;
     background-image: conic-gradient(from 30deg,
-        var(--c1) 40%,
-        var(--c2) 0 65%,
-        var(--c3) 0 85%,
-        var(--c4) 0
-    );
+            var(--c1) 40%,
+            var(--c2) 0 65%,
+            var(--c3) 0 85%,
+            var(--c4) 0);
 }
 
-.donut{
-    background-image: 
-        radial-gradient(
-            rgb(255, 255, 255) 0 40%,
+.donut {
+    background-image:
+        radial-gradient(rgb(255, 255, 255) 0 40%,
             transparent 40% 70%,
-            rgb(255, 255, 255) 70%
-        ),
+            rgb(255, 255, 255) 70%),
 
         conic-gradient(from 30deg,
             var(--c1) 40%,
             var(--c2) 0 65%,
             var(--c3) 0 85%,
-            var(--c4) 0
-        );
+            var(--c4) 0);
 }
-body.dark-mode .donut{
-    background-image: 
-        radial-gradient(
-            #2b2b2b 0 40%,
+
+body.dark-mode .donut {
+    background-image:
+        radial-gradient(#2b2b2b 0 40%,
             transparent 40% 70%,
-            #2b2b2b 70%
-        ),
+            #2b2b2b 70%),
 
         conic-gradient(from 30deg,
             var(--c1) 40%,
             var(--c2) 0 65%,
             var(--c3) 0 85%,
-            var(--c4) 0
-        );
+            var(--c4) 0);
 }
+body.dark-mode .calendar{
+    background-color: rgb(19, 19, 19);
+    color: white;
+    box-shadow: 0 0 15px #464545;
 
-.block-two{
+}
+.block-two {
     grid-column-start: 1;
     grid-row-start: 2;
     background-color: white;
     border-radius: 15px;
 }
 
-.block-three{
+.block-three {
     grid-column-start: 2;
     grid-row-start: 1;
     grid-row-end: 3;
@@ -263,65 +278,67 @@ body.dark-mode .donut{
     align-items: center;
 }
 
-.calendar{
-    background-color: #111111;
+.calendar {
+    background-color: white;
     border-radius: 10px;
-    box-shadow: 0 0 30px #222222;
+    box-shadow: 0 0 15px #bebebe;
     overflow: hidden;
     width: 260px;
     height: 330px;
-    color: white;
+    color: black;
     padding: 20px;
 }
 
-.calendar-header{
+.calendar-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 10px;
 }
 
-.btn{
+.btn {
     cursor: pointer;
 }
 
-#month-year{
+#month-year {
     font-weight: bold;
     font-size: 20px;
 }
 
-.weekdays, .days{
+.weekdays,
+.days {
     display: flex;
     flex-wrap: wrap;
 }
 
-.weekdays div, .days div{
+.weekdays div,
+.days div {
     width: 14.28%;
     text-align: center;
     padding: 10px 0;
     border-radius: 5px;
 }
 
-.days div{
+.days div {
     cursor: pointer;
     transition: background-color 0.3s;
 }
 
-.days div:hover{
+.days div:hover {
     background-color: white;
     color: orangered;
 }
 
-.days .today{
-    background-color: orangered ;
+.days .today {
+    background-color: orangered;
     color: white;
 }
 
-.days .fade{
+.days .fade {
     color: #555;
 }
 
-.block-four{
+.block-four {
     grid-column-start: 3;
     grid-column-end: 5;
     grid-row-start: 1;
@@ -330,7 +347,7 @@ body.dark-mode .donut{
     border-radius: 15px;
 }
 
-.chart-container{
+.chart-container {
     display: flex;
     align-items: flex-end;
     justify-content: space-around;
@@ -340,9 +357,10 @@ body.dark-mode .donut{
     border-left: 2px dashed rgb(0, 0, 0);
     border-bottom: 2px dashed rgb(0, 0, 0);
     padding: 10px;
+    margin-top: 10px;
 }
 
-.bar{
+.bar {
     width: 50%;
     background-color: #3498db;
     text-align: center;
@@ -351,26 +369,27 @@ body.dark-mode .donut{
     background: linear-gradient(180deg, #3498db, #1d6fa5);
     border-radius: 6px 6px 0 0;
 }
-.bar span{
+
+.bar span {
     display: block;
     padding: 5px 0;
 }
 
-.label{
+.label {
     text-align: center;
     margin-top: 0px;
 }
 
-.block-five{
+.block-five {
     grid-column-start: 1;
     grid-column-end: 3;
     grid-row-start: 3;
-    grid-row-end: 5; 
+    grid-row-end: 5;
     background-color: white;
     border-radius: 15px;
 }
 
-.block-six{
+.block-six {
     grid-column-start: 3;
     grid-column-end: 5;
     grid-row-start: 3;
@@ -378,31 +397,56 @@ body.dark-mode .donut{
     border-radius: 15px;
 }
 
-.block-seven{
+
+#zegarek{
+    font-weight: bold;
+    font-size: 100px;
+    display: flex;
+    margin-top: 20px;
+    margin-left: 150px;
+    font-family: Roboto;
+}
+
+
+.block-seven {
     grid-column-start: 3;
     grid-column-end: 4;
     grid-row-start: 4;
     background-color: white;
     border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.block-eight{
+input{
+    width: 250px;
+    height: 50px;
+    border-radius: 30px;
+    border: 2px solid gainsboro;
+    box-shadow: 1px 1px 1px;
+    padding: 5px;
+}
+
+.block-eight {
     grid-column-start: 4;
     grid-column-end: 5;
     grid-row-start: 4;
     background-color: white;
     border-radius: 15px;
 }
-.blocks > div {
+
+.blocks>div {
     background: #ffffff;
     border-radius: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0.1,0.18);
+    box-shadow: 0 4px 10px rgba(0, 0, 0.1, 0.18);
     transition: all 0.2s ease;
     padding: 10px;
 }
-.blocks > div:hover {
+
+.blocks>div:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 15px rgba(0,0,0,0.12);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.12);
 }
 
 body.dark-mode {
@@ -418,7 +462,165 @@ body.dark-mode nav {
     background: #2a2a2a;
 }
 
-body.dark-mode .blocks > div {
+body.dark-mode .blocks>div {
     background: #2b2b2b;
     color: #eee;
+}
+
+
+@media (max-width: 1200px) {
+
+    .blocks{
+        display: block;
+    }
+    
+    header {
+        width: 20%;
+        height: 100vh;
+    }
+    main {
+        width: 80%;
+        height: 100vh;
+    }
+    .blocks {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, auto);
+        gap: 6px;
+    }
+}
+
+@media (max-width: 900px) {
+    #zegarek{
+        font-size: 70px;
+        padding: 30px;
+        margin: 0;
+        margin-top: 20px;
+    }
+        .blocks{
+        display: block;
+    }
+    #user-avatar{
+        margin-right: 20px;
+    }
+    .bar{
+        width: 5%;
+        font-size: 8px;
+    }
+    body {
+        flex-direction: column;
+        overflow: auto; 
+    }
+    header {
+        width: 100%;
+        height: auto;
+        background: linear-gradient(90deg, #759aa1, #94c1ca);
+        display: flex;
+        overflow-x: auto;
+    }
+    header ul {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        padding: 10px 0;
+        margin-left: 10px;
+    }
+    header ul li {
+        margin-right: 20px;
+        border: none;
+    }
+    header ul li h1 {
+        margin: 0;
+        padding: 0 10px;
+        border: none;
+        font-size: 1rem;
+    }
+    main {
+        width: 100%;
+        height: auto;
+    }
+    nav {
+        height: auto;
+        padding: 10px 20px;
+        border-left: none;
+    }
+    .content {
+        height: auto;
+        padding: 10px 0;
+    }
+    .blocks {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        gap: 10px;
+        width: 95%;
+        margin: 0 auto;
+    }
+    .block-six{
+        height: 200px;
+    }
+    .block-seven{
+        height: 200px;
+    }
+    .block-one{
+        margin-top: 15px;
+    }
+    .block-two{
+        margin-top: 15px;
+    }
+    .block-three{
+        margin-top: 15px;
+    }
+    .block-four{
+            margin-top: 15px;
+    }
+    .block-five{
+        margin-top: 15px;
+    }
+    .block-six{
+        margin-top: 15px;
+    }
+    .block-seven{
+        margin-top: 15px;
+    }
+    .block-eight{
+        margin-top: 15px;
+    }
+    
+}
+
+@media (max-width: 600px) {
+    header ul {
+        flex-wrap: nowrap;
+        overflow-x: scroll;
+    }
+    .blocks {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        width: 95%;
+        margin: 0 auto;
+        gap: 15px;
+    }
+    .block-three .calendar {
+        width: 100%;
+        height: auto;
+    }
+    .charts .pie, .charts .donut {
+        width: 80vw;
+        aspect-ratio: 1 / 1;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    nav .nav-right {
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    header ul li h1 {
+        font-size: 0.8rem;
+        padding: 5px;
+    }
+    .user-profile img {
+        width: 30px;
+        height: 30px;
+    }
 }
