@@ -16,11 +16,6 @@ body {
 }
 
 body {
-    --c1: #6b6bd6;
-    --c2: #e74f4f;
-    --c3: #fc921f;
-    --c4: #149ece;
-
     display: flex;
     width: 100vw;
     height: 100vh;
@@ -208,6 +203,52 @@ body.dark-mode .content {
     border-radius: 15px;
 }
 
+
+
+.pie-one {
+    width: 50%;
+    aspect-ratio: 1;
+    margin-top: -30px;
+    
+    border-radius: 50%;
+    background-image: conic-gradient(from 30deg,
+            var(--chartOneOne),
+            var(--chartOneTwo),
+            var(--chartOneThree),
+            var(--chartOneFour) );
+}
+
+.pie-one p{
+    font-family: Roboto;
+    font-weight: bold;
+}
+.donut-one {
+    background-image:
+        radial-gradient(rgb(255, 255, 255) 0 40%,
+            transparent 40% 70%,
+            rgb(255, 255, 255) 70%),
+
+        conic-gradient(from 30deg, 
+
+            var(--chartOneOne),
+            var(--chartOneTwo),
+            var(--chartOneThree),
+            var(--chartOneFour) );
+}
+
+body.dark-mode .donut-one {
+    background-image:
+        radial-gradient(#2b2b2b 0 40%,
+            transparent 40% 70%,
+            #2b2b2b 70%),
+
+        conic-gradient(from 30deg,
+            var(--chartOneOne),
+            var(--chartOneTwo),
+            var(--chartOneThree),
+            var(--chartOneFour) );
+}
+
 .charts {
     height: 100%;
     display: flex;
@@ -218,53 +259,57 @@ body.dark-mode .content {
     gap: 2rem;
 }
 
-.pie {
-    width: 50%;
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background-image: conic-gradient(from 30deg,
-            var(--c1) 40%,
-            var(--c2) 0 65%,
-            var(--c3) 0 85%,
-            var(--c4) 0);
-}
-
-.donut {
-    background-image:
-        radial-gradient(rgb(255, 255, 255) 0 40%,
-            transparent 40% 70%,
-            rgb(255, 255, 255) 70%),
-
-        conic-gradient(from 30deg,
-            var(--c1) 40%,
-            var(--c2) 0 65%,
-            var(--c3) 0 85%,
-            var(--c4) 0);
-}
-
-body.dark-mode .donut {
-    background-image:
-        radial-gradient(#2b2b2b 0 40%,
-            transparent 40% 70%,
-            #2b2b2b 70%),
-
-        conic-gradient(from 30deg,
-            var(--c1) 40%,
-            var(--c2) 0 65%,
-            var(--c3) 0 85%,
-            var(--c4) 0);
-}
 body.dark-mode .calendar{
     background-color: rgb(19, 19, 19);
     color: white;
     box-shadow: 0 0 15px #464545;
 
 }
+
 .block-two {
     grid-column-start: 1;
     grid-row-start: 2;
     background-color: white;
     border-radius: 15px;
+}
+
+.pie-two {
+    width: 50%;
+    margin-top: -30px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-image: conic-gradient(from 30deg,
+            var(--chartTwoOne),
+            var(--chartTwoTwo),
+            var(--chartTwoThree),
+            var(--chartTwoFour) );
+}
+
+.donut-two {
+    background-image:
+        radial-gradient(rgb(255, 255, 255) 0 40%,
+            transparent 40% 70%,
+            rgb(255, 255, 255) 70%),
+
+        conic-gradient(from 30deg, 
+
+            var(--chartTwoOne),
+            var(--chartTwoTwo),
+            var(--chartTwoThree),
+            var(--chartTwoFour)  );
+}
+
+body.dark-mode .donut-two {
+    background-image:
+        radial-gradient(#2b2b2b 0 40%,
+            transparent 40% 70%,
+            #2b2b2b 70%),
+
+        conic-gradient(from 30deg,
+            var(--chartTwoOne),
+            var(--chartTwoTwo),
+            var(--chartTwoThree),
+            var(--chartTwoFour)  );
 }
 
 .block-three {
@@ -277,6 +322,8 @@ body.dark-mode .calendar{
     justify-content: center;
     align-items: center;
 }
+
+
 
 .calendar {
     background-color: white;
@@ -434,6 +481,45 @@ input{
     grid-row-start: 4;
     background-color: white;
     border-radius: 15px;
+}
+
+.pie-three {
+    width: 50%;
+    aspect-ratio: 1;
+    margin-top: -30px;
+    border-radius: 50%;
+    background-image: conic-gradient(from 30deg,
+            var(--chartThreeOne),
+            var(--chartThreeTwo),
+            var(--chartThreeThree),
+            var(--chartThreeFour) );
+}
+
+.donut-three {
+    background-image:
+        radial-gradient(rgb(255, 255, 255) 0 40%,
+            transparent 40% 70%,
+            rgb(255, 255, 255) 70%),
+
+        conic-gradient(from 30deg, 
+
+            var(--chartThreeOne),
+            var(--chartThreeTwo),
+            var(--chartThreeThree),
+            var(--chartThreeFour) );
+}
+
+body.dark-mode .donut-three {
+    background-image:
+        radial-gradient(#2b2b2b 0 40%,
+            transparent 40% 70%,
+            #2b2b2b 70%),
+
+        conic-gradient(from 30deg,
+            var(--chartThreeOne),
+            var(--chartThreeTwo),
+            var(--chartThreeThree),
+            var(--chartThreeFour) );
 }
 
 .blocks>div {
