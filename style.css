@@ -462,17 +462,27 @@ body.dark-mode .donut-two {
     background-color: white;
     border-radius: 15px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
 input{
     width: 250px;
-    height: 50px;
+    height: 20px;
+    margin: 5px;
     border-radius: 30px;
     border: 2px solid gainsboro;
     box-shadow: 1px 1px 1px;
     padding: 5px;
+}
+
+button{
+    width: 250px;
+    height: 20px;
+    border-radius: 30px;
+    border: 2px solid gainsboro;
+    box-shadow: 1px 1px 1px;
 }
 
 .block-eight {
